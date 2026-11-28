@@ -1,0 +1,23 @@
+
+@font-face {
+  font-family: 'Comic Shanns';
+  src: url('https://excalidraw.com') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body{
+    background-color: #011a0f;
+    color: rgb(213, 235, 226);
+    font-family: 'Excalifont', cursive, sans-serif;
+    align-items: center;
+    justify-content: center;
+}
+.nav{
+text-decoration: none;
+color:silver;
+}
+
+.hero{
+    
+}
