@@ -36,6 +36,8 @@ margin-top:-30px
     justify-content: center;
     align-items: center;
     list-style-type: none;
+    text-align: center;
+}
 .nav ul li{
     margin: 0 10px;
 }
@@ -52,7 +54,6 @@ margin-top:-30px
 .hero ul{
 display: flex;
 list-style-type: none;
-justify-content: center;
 
 
 }
