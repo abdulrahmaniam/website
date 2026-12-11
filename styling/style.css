@@ -6,18 +6,29 @@
   font-style: normal;
   font-display: swap;
 }
+:root {
+--bg: #011a0fff;
+--bg2: #072b1cff;
+--text: #ffffffff;
+--text2: #d5ebe2ff;
+--btn: #03bd98ff;
+}
+
+
+
+
 body{
-    background-color: #011a0f;
-    color: rgb(213, 235, 226);
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Excalifont', cursive, sans-serif;
     max-width: 70%;
     display: flex;
     margin:10px auto;
-    border:2px solid aqua;
+    border:2px solid var(--btn);
     padding:10px
 }
 .inner-body{
-  border:2px solid white;
+  border:2px solid var(--text2);
   /* margin:1px; */
   padding:20px;
   margin:0 auto;
@@ -27,7 +38,6 @@ body{
 }
 /* NAVIGATION BARRR */
 .nav{
-color:silver;
 margin-top:-30px
 
 }
@@ -43,7 +53,7 @@ margin-top:-30px
 }
 .nav ul li a{
   text-decoration: none;
-  color:white;
+  color:var(--text);
 }
 
 /* NAVIGATION BAR HOVERR */
@@ -63,7 +73,7 @@ justify-content: center;
 }
 .hero ul li a{
   text-decoration:none;
-  color:aqua
+  color:var(--text2)
 
 }
 
