@@ -54,6 +54,7 @@ margin-top:-30px
 .hero ul{
 display: flex;
 list-style-type: none;
+justify-content: center;
 
 
 }
