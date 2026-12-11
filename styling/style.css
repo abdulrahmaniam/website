@@ -1,0 +1,67 @@
+
+@font-face {
+  font-family: 'Comic Shanns';
+  src: url('https://excalidraw.com') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body{
+    background-color: #011a0f;
+    color: rgb(213, 235, 226);
+    font-family: 'Excalifont', cursive, sans-serif;
+    max-width: 70%;
+    display: flex;
+    margin:10px auto;
+    border:2px solid aqua;
+    padding:10px
+}
+.inner-body{
+  border:2px solid white;
+  /* margin:1px; */
+  padding:20px;
+  margin:0 auto;
+  justify-content: center;
+  text-align: center;
+
+}
+/* NAVIGATION BARRR */
+.nav{
+color:silver;
+margin-top:-30px
+
+}
+.nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+.nav ul li{
+    margin: 0 10px;
+}
+.nav ul li a{
+  text-decoration: none;
+  color:white;
+}
+
+/* NAVIGATION BAR HOVERR */
+.hero{
+  display: block;
+  justify-content: center;
+}
+.hero ul{
+display: flex;
+list-style-type: none;
+justify-content: center;
+
+
+}
+.hero ul li{
+  margin: 0 10px;
+}
+.hero ul li a{
+  text-decoration:none;
+  color:aqua
+
+}
+
