@@ -62,11 +62,19 @@ margin-top:-30px
   text-decoration: none;
   color:var(--text);
 }
-
-/* NAVIGATION BAR HOVERR */
+/* NAVIGATION BAR HOVER */
+.nav ul li a:hover{
+  text-decoration: underline;
+  color:var(--text2);
+}
+/* HERO SECTION */
 .hero{
   display: block;
   justify-content: center;
+}
+.hero-heading{
+  font-size:75px;
+  margin: 0;
 }
 .hero ul{
 display: flex;
