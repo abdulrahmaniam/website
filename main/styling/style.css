@@ -1,98 +1,125 @@
-
 @font-face {
-  font-family: 'Comic Shanns';
-  src: url('https://excalidraw.com') format('woff2');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Comic Shanns';
+    src: url('https://excalidraw.com') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
+
 :root {
---bg: #011a0fff;
---bg2: #072b1cff;
---text: #ffffffff;
---text2: #d5ebe2ff;
---btn: #03bd98ff;
+    --bg: #011a0fff;
+    --bg2: #072b1cff;
+    --text: rgb(230, 233, 231);
+    --text2: #d5ebe2ff;
+    --btn: #03bd98ff;
 }
 
-
-
-
-body{
+body {
     background-color: var(--bg);
     color: var(--text);
     font-family: 'Excalifont', cursive, sans-serif;
     max-width: 70%;
     display: flex;
-    margin:10px auto;
-    border:2px solid var(--btn);
-    padding:10px;
-    justify-content:center;
+    margin: 10px auto;
+    border: 2px solid var(--btn);
+    padding: 10px;
+    justify-content: center;
 }
-.inner-body{
-  border:2px solid var(--text2);
-  /* margin:1px; */
-  padding:20px;
-  margin:0 0;
-  justify-content: center;
-  text-align: center;
-  width:100%;
-  border-top:none;
-  margin-top:-9px;
-  border-bottom:none;
-  margin-bottom:-10px
+
+.border-me {
+    border-top: 2px solid var(--text2);
+    width: 100%;
+}
+
+.inner-body {
+    border: 2px solid var(--text2);
+    /* margin:1px; */
+    /* padding:20px; */
+    margin: 0 0;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    border-top: none;
+    margin-top: -9px;
+    border-bottom: none;
+    margin-bottom: -10px
+}
 
 
-}
 /* NAVIGATION BARRR */
-.nav{
-margin-top:-30px
 
+.nav {
+    margin-top: -30px
 }
-.nav ul{
+
+.nav ul {
     display: flex;
     justify-content: center;
     align-items: center;
     list-style-type: none;
     text-align: center;
 }
-.nav ul li{
+
+.nav ul li {
     margin: 0 10px;
 }
-.nav ul li a{
-  text-decoration: none;
-  color:var(--text);
+
+.nav ul li a {
+    text-decoration: none;
+    color: var(--text);
 }
+
+
 /* NAVIGATION BAR HOVER */
-.nav ul li a:hover{
-  text-decoration: underline;
-  color:var(--text2);
+
+.nav ul li a:hover {
+    text-decoration: underline;
+    color: var(--text2);
 }
+
+
 /* HERO SECTION */
-.hero{
-  display: block;
-  justify-content: center;
-  min-height:  max-content;
-}
-.hero-heading{
-  font-size:75px;
-  margin: 0;
-}
-.hero ul{
-display: flex;
-list-style-type: none;
-justify-content: center;
 
-}
-.hero ul li{
-  margin: 0 10px;
-}
-.hero ul li a{
-  text-decoration:none;
-  color:var(--text2)
-
+.hero {
+    display: block;
+    justify-content: center;
+    min-height: max-content;
 }
 
-.gif-image{
-height:1.2em;
-vertical-align: -0.2em; 
+.hero-heading {
+    font-size: 75px;
+    margin: 0;
+}
+
+.hero ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+
+.hero ul li {
+    margin: 0 10px;
+}
+
+.hero ul li a {
+    text-decoration: none;
+    color: var(--text2)
+}
+
+.gif-image {
+    height: 1.2em;
+    vertical-align: -0.2em;
+}
+
+
+/* // hc stats */
+
+.hacktime-stats {
+    margin: 10px;
+    padding: 10px;
+    width: 100%;
+    align-items: center;
+    height: auto;
+    margin-left: 0;
+    padding-left: 0;
 }
